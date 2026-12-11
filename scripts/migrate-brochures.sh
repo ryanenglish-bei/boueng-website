@@ -1,20 +1,15 @@
 #!/usr/bin/env bash
 # One-time copy of the brochure PDFs from the old WordPress site into brochures/pdfs/.
+# Reads each entry's "source_pdf" and "pdf" from brochures/brochures.json.
 # Run from the repo root:  bash scripts/migrate-brochures.sh
 set -euo pipefail
-cd "$(dirname "$0")/../brochures/pdfs"
-base="https://boueng.com/wp-content/uploads"
+cd "$(dirname "$0")/../brochures"
+mkdir -p pdfs
+python3 -c 'import json
+for b in json.load(open("brochures.json")):
+    if b.get("source_pdf"): print(b["source_pdf"], b["pdf"])' |
 while read -r src dest; do
-  [ -z "$src" ] && continue
   echo "-> $dest"
-  curl -fsSL "$base/$src" -o "$dest"
-done <<'LIST'
-2026/05/3487-Orange-Grove-N.pdf 3487-orange-grove-ave.pdf
-2023/06/10411-Old-Placerville-Rd-Ste-210-v3.pdf 10411-old-placerville-rd-ste-210.pdf
-2024/08/11351-Folsom-Blvd-Suite-1.pdf 11351-folsom-blvd-ste-1.pdf
-2015/05/10266-Rockingham.200.120-3.pdf 10266-rockingham-dr.pdf
-2025/01/3129-Fite-Stes-110-120-and-130-Flier-v1.pdf 3129-fite-circle.pdf
-2021/05/2200-sunrise-flier-168-220-240.pdf 2200-sunrise-blvd.pdf
-2018/08/11088-Olson-Flier.pdf 11088-olson-dr.pdf
-LIST
-echo "Done. $(ls *.pdf | wc -l) PDFs in brochures/pdfs/"
+  curl -fsSL "$src" -o "$dest"
+done
+echo "Done. $(ls pdfs/*.pdf | wc -l) PDFs in brochures/pdfs/"
