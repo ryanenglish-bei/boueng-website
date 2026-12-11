@@ -1,13 +1,13 @@
-// Renders brochure cards from /brochures/brochures.json.
-// To add a brochure: drop the PDF in brochures/pdfs/ and add an entry to brochures.json.
+// Renders listing cards from /listings/listings.json.
+// To add a listing: put the PDF in listings/pdfs/, a photo in listings/photos/, and add an entry to listings.json.
 (function () {
   var CONTACTS = {
-    "Ryan English": "renglish@boueng.com",
     "Blake Bouldin": "blake.bouldin@boueng.com",
+    "Ryan English": "renglish@boueng.com",
     "Bill Bouldin": "bbouldin@boueng.com",
     "Glenn English": "genglish@boueng.com"
   };
-  var list = document.getElementById("brochures");
+  var list = document.getElementById("listings");
   var count = document.getElementById("count");
   var buttons = document.querySelectorAll(".filters button");
   var items = [];
@@ -35,7 +35,11 @@
     var contact = b.contact
       ? 'Contact <a href="' + (email ? "mailto:" + email + "?subject=" + subject : "tel:+19163618000") + '">' + esc(b.contact) + "</a> · (916) 361-8000"
       : 'Call <a href="tel:+19163618000">(916) 361-8000</a>';
-    return '<li class="card" data-type="' + esc(b.type) + '">' +
+    var photo = b.photo
+      ? '<a class="card-photo" href="' + esc(b.pdf) + '" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">' +
+          '<img src="' + esc(b.photo) + '" alt="" loading="lazy" width="600" height="400"></a>'
+      : "";
+    return '<li class="card" data-type="' + esc(b.type) + '">' + photo +
       '<div class="card-top"><span class="tag">' + esc(b.type) + '</span><span class="deal">' + esc(b.deal) + "</span></div>" +
       '<div class="card-body">' +
         "<div><h2>" + esc(b.title) + '</h2><p class="addr">' + esc(b.address) + "<br>" + esc(b.city) + "</p></div>" +
@@ -52,7 +56,7 @@
   function render(type) {
     var shown = items.filter(function (b) { return type === "all" || b.type === type; });
     list.innerHTML = shown.map(card).join("");
-    count.textContent = shown.length + (shown.length === 1 ? " brochure" : " brochures");
+    count.textContent = shown.length + (shown.length === 1 ? " listing" : " listings");
     if (!shown.length) list.innerHTML = '<li class="empty">Nothing listed in this category right now. Call (916) 361-8000 and ask what\'s coming up.</li>';
   }
 
@@ -63,7 +67,7 @@
     });
   });
 
-  fetch("/brochures/brochures.json")
+  fetch("/listings/listings.json")
     .then(function (r) { return r.json(); })
     .then(function (data) { items = data; render("all"); })
     .catch(function () {

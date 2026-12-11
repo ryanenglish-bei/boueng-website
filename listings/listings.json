@@ -10,8 +10,8 @@
     "rate": "$0.725/SF NNN (nets about $0.23/SF)",
     "contact": "Ryan English",
     "pdf": "pdfs/3129-fite-circle-ste-140.pdf",
-    "source_pdf": "http://boueng.com/wp-content/uploads/2026/05/3129-Fite-Stes-140-Flier-05-08-26.pdf",
-    "updated": "2026-05"
+    "updated": "2026-05",
+    "photo": "photos/3129-fite-circle.jpg"
   },
   {
     "title": "11200 Pyrites Way",
@@ -24,8 +24,8 @@
     "rate": "$0.725/SF NNN",
     "contact": "Blake Bouldin",
     "pdf": "pdfs/11200-pyrites-way.pdf",
-    "source_pdf": "http://boueng.com/wp-content/uploads/2026/02/11200-Pyrites-Way-Flier-vBB2.pdf",
-    "updated": "2026-02"
+    "updated": "2026-02",
+    "photo": "photos/11200-pyrites-way.jpg"
   },
   {
     "title": "Fitzgerald Road Industrial",
@@ -38,8 +38,8 @@
     "rate": "Suite 10: $1.00/SF/mo, Modified Gross · Suite 2: call for rate",
     "contact": "Blake Bouldin",
     "pdf": "pdfs/fitzgerald-rd-ste-10-and-2.pdf",
-    "source_pdf": "http://boueng.com/wp-content/uploads/2026/08/3339-Fitzgerald-Flier-Suite-10.pdf",
-    "updated": "2026-12"
+    "updated": "2026-12",
+    "photo": "photos/fitzgerald-rd.jpg"
   },
   {
     "title": "North Watt Industrial",
@@ -52,8 +52,8 @@
     "rate": "$0.99/SF/mo, Industrial Gross, no CAM",
     "contact": "Ryan English",
     "pdf": "pdfs/3485-orange-grove-ave-ste-e.pdf",
-    "source_pdf": "http://boueng.com/wp-content/uploads/2026/10/3485-E-Orange-Grove-10-26.pdf",
-    "updated": "2026-10"
+    "updated": "2026-10",
+    "photo": "photos/3485-orange-grove-ave.jpg"
   },
   {
     "title": "2200 Sunrise Boulevard",
@@ -66,8 +66,8 @@
     "rate": "Call for terms",
     "contact": "Blake Bouldin",
     "pdf": "pdfs/2200-sunrise-blvd.pdf",
-    "source_pdf": "http://boueng.com/wp-content/uploads/2026/08/2200-Sunrise-Brochure-Stes-168-220-v2.pdf",
-    "updated": "2026-08"
+    "updated": "2026-08",
+    "photo": "photos/2200-sunrise-blvd.jpg"
   },
   {
     "title": "1624 Santa Clara Drive",
@@ -80,8 +80,8 @@
     "rate": "$1.85/RSF/mo, Fully Serviced",
     "contact": "Blake Bouldin",
     "pdf": "pdfs/1624-santa-clara-dr.pdf",
-    "source_pdf": "http://boueng.com/wp-content/uploads/2026/09/1624-Santa-Clara-Flier-Stes-110-232-250-v1.1.pdf",
-    "updated": "2026-09"
+    "updated": "2026-09",
+    "photo": "photos/1624-santa-clara-dr.jpg"
   },
   {
     "title": "Douglas Blvd Dental Suite",
@@ -94,7 +94,7 @@
     "rate": "Call for terms",
     "contact": "Blake Bouldin",
     "pdf": "pdfs/2520-douglas-blvd-ste-120.pdf",
-    "source_pdf": "http://boueng.com/wp-content/uploads/2026/08/2520-Douglas-Suite-120-Flier.pdf",
-    "updated": "2026-08"
+    "updated": "2026-08",
+    "photo": "photos/2520-douglas-blvd.jpg"
   }
 ]

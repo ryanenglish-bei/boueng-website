@@ -1,5 +1,6 @@
 # Old WordPress URLs -> new pages (Netlify and Cloudflare Pages both read this file)
-/allproperties/*        /brochures/  301
-/for-sale/*             /brochures/  301
-/for-lease/*            /brochures/  301
-/wp-content/uploads/*   /brochures/  301
+/brochures/*            /listings/:splat  301
+/allproperties/*        /listings/  301
+/for-sale/*             /listings/  301
+/for-lease/*            /listings/  301
+/wp-content/uploads/*   /listings/  301

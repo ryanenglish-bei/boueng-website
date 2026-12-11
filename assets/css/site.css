@@ -163,3 +163,8 @@ a{color:inherit}
   .row2{grid-template-columns:1fr}
   .home-hero{padding:64px 0 56px}
 }
+
+/* Listing photos */
+.card-photo{display:block;aspect-ratio:3/2;overflow:hidden;background:var(--soft)}
+.card-photo img{width:100%;height:100%;object-fit:cover;transition:transform .3s}
+.card:hover .card-photo img{transform:scale(1.03)}

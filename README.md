@@ -4,7 +4,7 @@ Static website for Bouldin & English, Inc. Plain HTML, CSS and a little JavaScri
 
 ## Pages
 - `/` home: `index.html`
-- `/brochures/` brochures: see `BROCHURES.md` for adding or removing a brochure
+- `/listings/` listings: see `LISTINGS.md` for adding or removing a listing
 - `/contact/` contact forms (owner and tenant), with a thank-you page at `/contact/thanks/`
 
 Shared styles live in `assets/css/site.css`, shared script in `assets/js/site.js`, logos in `assets/img/`.
