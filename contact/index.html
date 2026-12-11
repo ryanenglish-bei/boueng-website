@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Bouldin &amp; English, Inc.</title>
+<meta name="description" content="Contact Bouldin &amp; English, Inc. about property management, leasing, sales or finding commercial space in the Sacramento region. (916) 361-8000.">
+<link rel="canonical" href="https://www.boueng.com/contact/">
+<link rel="icon" href="/assets/img/logo.svg" type="image/svg+xml">
+<meta property="og:title" content="Contact | Bouldin &amp; English, Inc.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caladea:wght@400;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/site.css">
+<script src="/assets/js/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Bouldin &amp; English, Inc. home"><img src="/assets/img/logo.svg" alt="Bouldin &amp; English, Inc." width="284" height="52"></a>
+    <nav class="nav" aria-label="Main">
+      <a href="/">Home</a>
+      <a href="/brochures/">Brochures</a>
+      <a href="/contact/" aria-current="page">Contact</a>
+      <a href="https://boueng.appfolio.com/connect/users/sign_in" rel="noopener">Tenant Portal</a>
+      <a class="call" href="tel:+19163618000">(916) 361-8000</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="eyebrow">Contact</p>
+      <h1>Let's start a conversation</h1>
+      <p class="lede">Whether you're ready to move or just weighing options, you'll hear back from one of our principals with a straight answer.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap contact-layout">
+      <div class="contact-forms">
+        <div class="form-tabs" role="tablist" aria-label="Who are you?">
+          <button type="button" role="tab" id="tab-owner" aria-controls="panel-owner" aria-selected="true">I own or invest in property</button>
+          <button type="button" role="tab" id="tab-tenant" aria-controls="panel-tenant" aria-selected="false">I'm looking for space</button>
+        </div>
+
+        <div class="form-panel" id="panel-owner" role="tabpanel" aria-labelledby="tab-owner">
+          <p class="form-intro">Tell us about your property. We'll give you an honest read on its management needs, market position and options, with no cost or obligation.</p>
+          <form name="owner-inquiry" method="POST" action="/contact/thanks/" data-netlify="true" netlify-honeypot="bot-field">
+            <input type="hidden" name="form-name" value="owner-inquiry">
+            <p class="hp"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+            <div class="row2">
+              <label>First name *<input name="first_name" required autocomplete="given-name"></label>
+              <label>Last name *<input name="last_name" required autocomplete="family-name"></label>
+            </div>
+            <div class="row2">
+              <label>Email *<input type="email" name="email" required autocomplete="email"></label>
+              <label>Phone<input type="tel" name="phone" autocomplete="tel"></label>
+            </div>
+            <label>I'm interested in *
+              <select name="interest" required>
+                <option value="">Choose one</option>
+                <option>Property management</option>
+                <option>Leasing my property</option>
+                <option>Selling my property</option>
+                <option>Investment advice or a valuation</option>
+                <option>1031 exchange help</option>
+                <option>Something else</option>
+              </select>
+            </label>
+            <label>Property address or description<input name="property"></label>
+            <label>Tell us more *<textarea name="message" rows="5" required></textarea></label>
+            <button class="btn btn-primary" type="submit">Send</button>
+          </form>
+        </div>
+
+        <div class="form-panel" id="panel-tenant" role="tabpanel" aria-labelledby="tab-tenant">
+          <p class="form-intro">Tell us the size, type and area you need. We'll send what fits, including space that isn't on a brochure yet.</p>
+          <form name="tenant-inquiry" method="POST" action="/contact/thanks/" data-netlify="true" netlify-honeypot="bot-field">
+            <input type="hidden" name="form-name" value="tenant-inquiry">
+            <p class="hp"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+            <div class="row2">
+              <label>Your name *<input name="name" required autocomplete="name"></label>
+              <label>Company<input name="company" autocomplete="organization"></label>
+            </div>
+            <div class="row2">
+              <label>Email *<input type="email" name="email" required autocomplete="email"></label>
+              <label>Phone<input type="tel" name="phone" autocomplete="tel"></label>
+            </div>
+            <div class="row2">
+              <label>Space type *
+                <select name="space_type" required>
+                  <option value="">Choose one</option>
+                  <option>Office</option>
+                  <option>Industrial / warehouse</option>
+                  <option>Flex</option>
+                  <option>Retail</option>
+                  <option>Not sure yet</option>
+                </select>
+              </label>
+              <label>Size needed *
+                <select name="size" required>
+                  <option value="">Choose one</option>
+                  <option>Under 2,000 SF</option>
+                  <option>2,000 to 5,000 SF</option>
+                  <option>5,000 to 15,000 SF</option>
+                  <option>15,000 SF or more</option>
+                </select>
+              </label>
+            </div>
+            <div class="row2">
+              <label>Preferred area<input name="area" placeholder="e.g. Rancho Cordova, Highway 50"></label>
+              <label>Timing
+                <select name="timing">
+                  <option value="">Choose one</option>
+                  <option>As soon as possible</option>
+                  <option>1 to 3 months</option>
+                  <option>3 to 6 months</option>
+                  <option>6 months or more</option>
+                  <option>Just exploring</option>
+                </select>
+              </label>
+            </div>
+            <label>Anything else we should know?<textarea name="message" rows="4"></textarea></label>
+            <button class="btn btn-primary" type="submit">Send</button>
+          </form>
+        </div>
+      </div>
+
+      <aside class="contact-aside">
+        <div class="contact-box">
+          <h2>Call or email</h2>
+          <p><a class="big" href="tel:+19163618000">(916) 361-8000</a></p>
+          <p>Bill Bouldin<br><a href="mailto:bbouldin@boueng.com">bbouldin@boueng.com</a></p>
+          <p>Glenn English<br><a href="mailto:genglish@boueng.com">genglish@boueng.com</a></p>
+        </div>
+        <div class="contact-box">
+          <h2>Office</h2>
+          <p>10411 Old Placerville Road, Suite 215<br>Sacramento, CA 95827</p>
+          <p><a href="https://www.google.com/maps/search/?api=1&amp;query=10411+Old+Placerville+Road+Suite+215+Sacramento+CA+95827" rel="noopener">Get directions →</a></p>
+        </div>
+        <div class="contact-box">
+          <h2>Current tenants</h2>
+          <p>Pay rent, submit a maintenance request or view your account in the tenant portal.</p>
+          <p><a href="https://boueng.appfolio.com/connect/users/sign_in" rel="noopener">Tenant Portal →</a></p>
+        </div>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <img src="/assets/img/logo-reversed.svg" alt="Bouldin &amp; English, Inc." width="306" height="56">
+        <p>Commercial real estate brokerage and property management for office, industrial, flex and retail properties in Northern California.</p>
+      </div>
+      <div>
+        <h3>Visit</h3>
+        <p>10411 Old Placerville Road, Suite 215<br>Sacramento, CA 95827</p>
+        <p><a href="tel:+19163618000">(916) 361-8000</a></p>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p>Bill Bouldin<br><a href="mailto:bbouldin@boueng.com">bbouldin@boueng.com</a></p>
+        <p>Glenn English<br><a href="mailto:genglish@boueng.com">genglish@boueng.com</a></p>
+        <p><a href="https://boueng.appfolio.com/connect/users/sign_in" rel="noopener">Tenant Portal →</a></p>
+      </div>
+    </div>
+    <div class="legal">
+      <span>© <span id="year">2026</span> Bouldin &amp; English, Inc. Est. 1984.</span>
+      <span>Bill Bouldin, CA DRE #00812209 · Glenn English, CA DRE #00840864</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

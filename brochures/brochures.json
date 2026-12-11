@@ -1,0 +1,93 @@
+[
+  {
+    "title": "North Watt Industrial",
+    "address": "3487 Orange Grove Ave",
+    "city": "North Highlands, CA",
+    "type": "Industrial",
+    "deal": "For Lease",
+    "submarket": "",
+    "size": "2,400 SF",
+    "rate": "$0.99/SF/mo, Industrial Gross, no CAM",
+    "contact": "Bill Bouldin",
+    "pdf": "pdfs/3487-orange-grove-ave.pdf",
+    "updated": "2026-05"
+  },
+  {
+    "title": "American Center Office Park",
+    "address": "10411 Old Placerville Rd, Suite 210",
+    "city": "Sacramento, CA 95827",
+    "type": "Office",
+    "deal": "For Lease",
+    "submarket": "Highway 50 / Mather Field Road",
+    "size": "4,378 SF",
+    "rate": "$1.55/SF/mo",
+    "contact": "Glenn English",
+    "pdf": "pdfs/10411-old-placerville-rd-ste-210.pdf",
+    "updated": "2023-06"
+  },
+  {
+    "title": "11351 Folsom Boulevard, Suite 1",
+    "address": "11351 Folsom Blvd, Suite 1",
+    "city": "Rancho Cordova, CA 95742",
+    "type": "Industrial",
+    "deal": "For Lease",
+    "submarket": "Highway 50 / Sunrise Boulevard",
+    "size": "7,000 SF",
+    "rate": "$0.85/SF/mo",
+    "contact": "Bill Bouldin",
+    "pdf": "pdfs/11351-folsom-blvd-ste-1.pdf",
+    "updated": "2024-08"
+  },
+  {
+    "title": "10266 Rockingham Drive",
+    "address": "10266 Rockingham Dr",
+    "city": "Sacramento, CA 95827",
+    "type": "Office",
+    "deal": "For Lease",
+    "submarket": "Highway 50 Corridor",
+    "size": "5,500 SF",
+    "rate": "$1.50/RSF, full service minus janitorial",
+    "contact": "Bill Bouldin",
+    "pdf": "pdfs/10266-rockingham-dr.pdf",
+    "updated": "2015-05"
+  },
+  {
+    "title": "3129 Fite Circle",
+    "address": "3129 Fite Circle, Suites 110, 120 & 130",
+    "city": "Sacramento, CA 95827",
+    "type": "Industrial",
+    "deal": "For Lease",
+    "submarket": "Highway 50 Corridor",
+    "size": "11,217 to 35,233 SF",
+    "rate": "$0.80 to $0.85/SF/mo",
+    "contact": "Bill Bouldin",
+    "pdf": "pdfs/3129-fite-circle.pdf",
+    "updated": "2025-01"
+  },
+  {
+    "title": "2200 Sunrise Boulevard",
+    "address": "2200 Sunrise Blvd",
+    "city": "Gold River, CA 95670",
+    "type": "Office",
+    "deal": "For Lease",
+    "submarket": "Sunrise / Highway 50 Corridor",
+    "size": "2,266 to 3,128 SF",
+    "rate": "Call for rate",
+    "contact": "Bill Bouldin",
+    "pdf": "pdfs/2200-sunrise-blvd.pdf",
+    "updated": "2021-05"
+  },
+  {
+    "title": "Cordova Station Retail Center",
+    "address": "11088 Olson Dr",
+    "city": "Rancho Cordova, CA 95670",
+    "type": "Retail",
+    "deal": "For Lease",
+    "submarket": "Zinfandel & Highway 50",
+    "size": "1,443 to 5,524 SF",
+    "rate": "$1.55 to $1.65/SF/mo",
+    "contact": "Glenn English",
+    "pdf": "pdfs/11088-olson-dr.pdf",
+    "updated": "2018-08"
+  }
+]
