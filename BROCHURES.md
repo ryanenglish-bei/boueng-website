@@ -8,7 +8,7 @@ Lives at `/brochures/`. Cards are built from `brochures/brochures.json`; the PDF
    - `type`: Office, Industrial, Flex, Retail or Land (drives the filter buttons)
    - `deal`: "For Lease" or "For Sale"
    - `size`, `rate`, `submarket`: shown on the card; leave `""` to hide
-   - `contact`: "Bill Bouldin" or "Glenn English" (links to their email)
+   - `contact`: "Ryan English" or "Blake Bouldin" (links to their email; names and emails are listed at the top of `assets/js/brochures.js`)
 3. Commit. The host redeploys automatically.
 
 ## Remove one

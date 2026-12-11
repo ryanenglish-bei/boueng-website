@@ -2,6 +2,8 @@
 // To add a brochure: drop the PDF in brochures/pdfs/ and add an entry to brochures.json.
 (function () {
   var CONTACTS = {
+    "Ryan English": "renglish@boueng.com",
+    "Blake Bouldin": "blake.bouldin@boueng.com",
     "Bill Bouldin": "bbouldin@boueng.com",
     "Glenn English": "genglish@boueng.com"
   };
