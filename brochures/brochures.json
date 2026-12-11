@@ -28,21 +28,21 @@
     "updated": "2026-02"
   },
   {
-    "title": "3339 Fitzgerald Road",
-    "address": "3339 Fitzgerald Road, Suite 10",
+    "title": "Fitzgerald Road Industrial",
+    "address": "3339 Fitzgerald Rd, Suite 10 · 3319 Fitzgerald Rd, Suite 2",
     "city": "Rancho Cordova, CA 95742",
     "type": "Industrial",
     "deal": "For Lease",
     "submarket": "South Sunrise Blvd / Highway 50",
-    "size": "3,200 SF",
-    "rate": "$1.00/SF/mo, Modified Gross",
+    "size": "3339 Suite 10: 3,200 SF · 3319 Suite 2: 1,600 SF",
+    "rate": "Suite 10: $1.00/SF/mo, Modified Gross · Suite 2: call for rate",
     "contact": "Blake Bouldin",
     "pdf": "pdfs/3339-fitzgerald-rd-ste-10.pdf",
     "source_pdf": "http://boueng.com/wp-content/uploads/2026/08/3339-Fitzgerald-Flier-Suite-10.pdf",
-    "updated": "2026-08"
+    "updated": "2026-12"
   },
   {
-    "title": "North Watt Industrial, Suite E",
+    "title": "North Watt Industrial",
     "address": "3485 Orange Grove Ave, Suite E",
     "city": "North Highlands, CA 95660",
     "type": "Industrial",
@@ -54,20 +54,6 @@
     "pdf": "pdfs/3485-orange-grove-ave-ste-e.pdf",
     "source_pdf": "http://boueng.com/wp-content/uploads/2026/10/3485-E-Orange-Grove-10-26.pdf",
     "updated": "2026-10"
-  },
-  {
-    "title": "North Watt Industrial, Suite N",
-    "address": "3487 Orange Grove Ave, Suite N",
-    "city": "North Highlands, CA 95660",
-    "type": "Industrial",
-    "deal": "For Lease",
-    "submarket": "I-80 / Business 80",
-    "size": "2,400 SF",
-    "rate": "$0.99/SF/mo, Industrial Gross, no CAM",
-    "contact": "Ryan English",
-    "pdf": "pdfs/3487-orange-grove-ave-ste-n.pdf",
-    "source_pdf": "http://boueng.com/wp-content/uploads/2026/05/3487-Orange-Grove-N.pdf",
-    "updated": "2026-05"
   },
   {
     "title": "2200 Sunrise Boulevard",
@@ -91,7 +77,7 @@
     "deal": "For Lease",
     "submarket": "Roseville / Douglas Blvd",
     "size": "725 to 2,240 RSF (5,633 RSF total)",
-    "rate": "$1.75 to $1.85/SF, Full Service",
+    "rate": "$1.85/RSF/mo, Fully Serviced",
     "contact": "Blake Bouldin",
     "pdf": "pdfs/1624-santa-clara-dr.pdf",
     "source_pdf": "http://boueng.com/wp-content/uploads/2026/09/1624-Santa-Clara-Flier-Stes-110-232-250-v1.1.pdf",
@@ -110,19 +96,5 @@
     "pdf": "pdfs/2520-douglas-blvd-ste-120.pdf",
     "source_pdf": "http://boueng.com/wp-content/uploads/2026/08/2520-Douglas-Suite-120-Flier.pdf",
     "updated": "2026-08"
-  },
-  {
-    "title": "American Center Office Park",
-    "address": "10395 Old Placerville Road, Suite 200",
-    "city": "Sacramento, CA 95827",
-    "type": "Office",
-    "deal": "For Lease",
-    "submarket": "Highway 50 / Mather Field Road",
-    "size": "4,912 RSF",
-    "rate": "$1.50 to $1.75/RSF, Full Service Gross",
-    "contact": "Ryan English",
-    "pdf": "pdfs/10395-old-placerville-rd-ste-200.pdf",
-    "source_pdf": "http://boueng.com/wp-content/uploads/2025/02/10395-opr-Suite-200.pdf",
-    "updated": "2025-02"
   }
 ]
