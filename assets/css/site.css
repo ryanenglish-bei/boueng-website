@@ -206,7 +206,7 @@ a{text-decoration-color:var(--fennel);text-decoration-thickness:2px;text-underli
 .home-hero .lede,.page-hero p.lede{color:#DCD9CE}
 .wordmark{display:flex;align-items:center;font-family:var(--display);font-weight:700;font-size:clamp(34px,4.6vw,54px);line-height:1;color:var(--pampas);margin:0 0 22px;letter-spacing:.005em}
 .wordmark .w1{position:relative;z-index:2}
-.wordmark .amp{font-family:Outfit,var(--sans);font-weight:700;font-size:1.82em;line-height:.8;color:transparent;-webkit-text-stroke:.05em var(--fennel);margin:0 -.11em 0 -.08em;position:relative;z-index:1;transform:translateY(.04em)}
+.wordmark .amp{font-family:Outfit,var(--sans);font-weight:700;font-size:1.82em;line-height:.8;color:transparent;-webkit-text-stroke:.05em var(--fennel);margin:0 -.16em 0 -.03em;position:relative;z-index:1;transform:translateY(.04em)}
 @supports not (-webkit-text-stroke:1px black){.wordmark .amp{color:var(--fennel)}}
 
 /* Buttons */
