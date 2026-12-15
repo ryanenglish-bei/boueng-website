@@ -177,3 +177,12 @@ a{color:inherit}
 @supports not (-webkit-text-stroke:1px black){.wordmark .amp{color:var(--gold)}}
 .site-footer img{height:60px}
 .footer-name{font-family:"Playfair Display",Georgia,serif;font-weight:700;font-size:20px;color:var(--on-ink);margin:0 0 10px}
+
+/* Interim colors, option D (Dec 2026): gray and gold with Cedar accents and a dark top bar */
+:root{--gold:#D9AE45;--gold-hover:#E6C066;--teal:#8A5A3C;--teal-deep:#55301A;--seafoam:#EFE7DC;--soft:#F6F2EC;--line:#E6DED3}
+.site-header{background:var(--ink);border-bottom-color:#ffffff14}
+.nav a{color:#E6E7E8}
+.nav a:hover{background:#ffffff14;color:#fff}
+.nav a[aria-current=page]{color:#fff;box-shadow:inset 0 -2px 0 var(--gold)}
+.nav .call{background:var(--gold);color:var(--ink)}
+.nav .call:hover{background:var(--gold-hover);color:var(--ink)}
