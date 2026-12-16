@@ -265,3 +265,4 @@ a{color:inherit}
 .photo-slot .ph{aspect-ratio:4/5;background:var(--soft);border:1px dashed #CFC6B2;border-radius:4px;display:flex;align-items:center;justify-content:center;color:#9A927F;font-size:14px}
 .photo-slot img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px;display:block}
 .photo-slot figcaption{font-size:13px;color:var(--muted,#6B6F75);margin-top:8px;line-height:1.4}
+.story-solo{grid-template-columns:1fr}.story-solo>div{max-width:760px}
