@@ -19,3 +19,6 @@ The header and footer are repeated in each page; if you change one, change them 
 
 ## Preview locally
 `python3 -m http.server` in this folder, then open http://localhost:8000/
+
+## Branch: home-refresh
+Draft home page (stats, story, services page, drone hero loop with muted treatment). Preview: home-refresh--gentle-souffle-39d7d2.netlify.app
