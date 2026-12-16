@@ -163,6 +163,9 @@
   </div>
 </footer>
 <script>
+  // Preview helper: ?tone=full shows the loop in full color, ?tone=muted (default) muted
+  var tone = new URLSearchParams(location.search).get('tone');
+  if (tone === 'full') document.querySelector('.home-hero').classList.remove('tone-muted');
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
     var v = document.querySelector('.hero-video'); if (v) { v.removeAttribute('autoplay'); v.pause(); }
   }
