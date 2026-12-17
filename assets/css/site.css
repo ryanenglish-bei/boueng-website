@@ -302,3 +302,13 @@ a{color:inherit}
   .map-city span{font-size:15px}
   .map-office img{height:24px}
 }
+
+/* ---- Muted terracotta accent (preview 12-16) ----
+   Replaces the cedar-brown accent. --teal = rules, borders, hovers (muted terracotta);
+   --teal-deep = small text, eyebrows, links (deeper so it reads on cream/white, 5.3:1).
+   Brighter #C8643B is kept for map "space available" pins. */
+:root{--teal:#C07A5A;--teal-deep:#9C4F33;--seafoam:#EFE7DC;--terracotta:#C8643B}
+.deal{color:var(--teal-deep)}
+.feat-meta .tag{color:#E9A585}
+.section-head h2::after,.map-section h2::after{content:none}
+.stats .stat strong,.stats strong{color:inherit}
