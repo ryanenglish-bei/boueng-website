@@ -58,13 +58,13 @@
   });
 
   L.marker(DOWNTOWN.ll, { keyboard: false, title: DOWNTOWN.name,
-    icon: L.divIcon({ className: "map-downtown", html: '<i></i><span>Downtown<br>Sacramento</span>', iconSize: null })
+    icon: L.divIcon({ className: "map-downtown", html: '<div class="mk"><i></i><span>Downtown<br>Sacramento</span></div>', iconSize: null })
   }).addTo(map);
 
   var pins = PROPS.map(function (p) {
     if (p.office) {
       return { p: p, m: L.marker(OFFICE.ll, { title: OFFICE.name + " · " + p.name, zIndexOffset: 1000, keyboard: false,
-        icon: L.divIcon({ className: "map-office", html: '<img src="/assets/img/monogram-reversed.svg" alt=""><span>Our office</span>', iconSize: null })
+        icon: L.divIcon({ className: "map-office", html: '<div class="mk"><img src="/assets/img/monogram-reversed.svg" alt=""><span>Our office</span></div>', iconSize: null })
       }).addTo(map) };
     }
     return { p: p, m: L.marker(p.ll, { title: p.name, keyboard: false,
