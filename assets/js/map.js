@@ -29,9 +29,9 @@
     { name: "22–26 Harter Ave", ll: [38.6852, -121.7609] }
   ];
   var TOWNS = [
-    ["Rancho Cordova", 38.6005, -121.2950], ["Folsom", 38.6780, -121.1760], ["Roseville", 38.7600, -121.2880],
-    ["Rocklin", 38.8090, -121.2350], ["Elk Grove", 38.4088, -121.3716], ["West Sacramento", 38.5560, -121.5300],
-    ["Woodland", 38.6785, -121.7733], ["North Highlands", 38.6650, -121.3770], ["Gold River", 38.6330, -121.2470]
+    ["Rancho Cordova", 38.6000, -121.3420], ["Folsom", 38.6780, -121.1760], ["Roseville", 38.7600, -121.2880],
+    ["Rocklin", 38.8090, -121.2350], ["Elk Grove", 38.4088, -121.3716], ["West Sacramento", 38.5480, -121.5600],
+    ["Woodland", 38.6785, -121.7733], ["North Highlands", 38.6650, -121.3770], ["Gold River", 38.6400, -121.2230]
   ];
 
   var map = L.map(el, { scrollWheelZoom: false, zoomSnap: 0.25, attributionControl: true });
@@ -41,7 +41,7 @@
   map.attributionControl.setPrefix(false);
 
   function fit() {
-    map.fitBounds(L.latLngBounds(PROPS.map(function (p) { return p.ll; }).concat([DOWNTOWN.ll])), { padding: [36, 36] });
+    map.fitBounds(L.latLngBounds(PROPS.map(function (p) { return p.ll; }).concat([DOWNTOWN.ll])), { padding: [28, 28] });
   }
   fit();
   window.addEventListener("resize", function () { clearTimeout(fit.t); fit.t = setTimeout(fit, 150); });
@@ -80,7 +80,7 @@
       if (!hit) return;
       var href = "/listings/#" + hit;
       x.m.setIcon(L.divIcon({ className: "map-pin is-available",
-        html: '<a href="' + href + '" aria-label="' + x.p.name + ': space available, see listing"><i></i></a>', iconSize: [22, 22] }));
+        html: '<a href="' + href + '" aria-label="' + x.p.name + ': space available, see listing"><i></i></a>', iconSize: [18, 18] }));
       x.m.setZIndexOffset(500);
     });
   }).catch(function () {});

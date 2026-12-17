@@ -296,3 +296,12 @@ a{color:inherit}
 .property-map .leaflet-control-attribution{font-size:10px;background:rgba(255,255,255,.7)}
 .card.is-target{box-shadow:0 0 0 3px var(--gold)}
 .card{scroll-margin-top:96px}
+@media (max-width:640px){
+  .property-map{height:420px}
+  .map-town{display:none}
+  .map-office span{display:none}
+  .map-office img{width:26px;height:26px;padding:2px}
+  .map-office{transform:translate(-13px,-13px)}
+  .map-downtown span{font-size:10px;text-align:right}
+  .map-downtown{flex-direction:row-reverse;transform:translate(calc(-100% + 9px),-9px)}
+}
