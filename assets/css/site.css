@@ -266,3 +266,10 @@ a{color:inherit}
 .photo-slot img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px;display:block}
 .photo-slot figcaption{font-size:13px;color:var(--muted,#6B6F75);margin-top:8px;line-height:1.4}
 .story-solo{grid-template-columns:1fr}.story-solo>div{max-width:760px}
+
+/* Hero headline: Playfair Regular, smaller (Dec 16) */
+.home-hero h1{font-family:"Playfair Display",Georgia,serif;font-weight:400;font-size:clamp(28px,3.4vw,42px);line-height:1.2;max-width:780px;margin-bottom:0}
+/* Bottom CTA owner/tenant choice, styled like the contact page tabs */
+.cta-choice{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.cta-choice a{font-size:15px;font-weight:600;border:1px solid var(--ink);background:#fff;color:var(--ink);padding:11px 20px;border-radius:999px;text-decoration:none;transition:background .15s,color .15s}
+.cta-choice a:hover,.cta-choice a:focus-visible{background:var(--teal-deep);border-color:var(--teal-deep);color:#fff}
