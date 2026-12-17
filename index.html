@@ -52,7 +52,9 @@
     <div class="wrap">
       <p class="wordmark" aria-label="Bouldin &amp; English"><span class="w1" aria-hidden="true">Bouldin</span><span class="amp" aria-hidden="true">&amp;</span><span class="w2" aria-hidden="true">English</span></p>
       <p class="eyebrow">Sacramento commercial real estate</p>
-      <h1>Brokerage and property management by a team that treats your property like its own.</h1>
+      <div class="opt" data-group="hero" data-opt="a"><h1>Your building, run like it's our own.</h1></div>
+      <div class="opt" data-group="hero" data-opt="b" hidden><h1>A new generation of commercial property management, with over 40 years behind it.</h1></div>
+      <div class="opt" data-group="hero" data-opt="c" hidden><h1>Stronger buildings. Clearer numbers. Less on your plate.</h1></div>
     </div>
   </section>
 
@@ -66,14 +68,35 @@
 
   <section class="section story">
     <div class="wrap story-grid story-solo">
-      <div>
+      <div class="opt" data-group="sec" data-opt="a">
         <p class="eyebrow dark">For property owners</p>
         <h2>What you get with us</h2>
-                <ul class="how-list">
+        <ul class="how-list">
           <li><strong>Your level of involvement.</strong> Be as hands-on or hands-off as you like.</li>
           <li><strong>Fast, personal response.</strong> Questions get answered quickly by people who know your building.</li>
           <li><strong>Repairs and improvements.</strong> Trusted, long-term vendors and contractors, with every project aimed at adding value to your building.</li>
           <li><strong>Modern software.</strong> An AppFolio owner portal with custom monthly statements, plus an annual budget we build with you.</li>
+        </ul>
+        <p><a class="text-link" href="/services/#management">See how we manage →</a></p>
+      </div>
+      <div class="opt" data-group="sec" data-opt="b" hidden>
+        <p class="eyebrow dark">For property owners</p>
+        <h2>Own the building. We'll handle the rest.</h2>
+        <div class="promise-grid">
+          <div><h3>Know where you stand</h3><p>Custom monthly statements in your AppFolio owner portal, and an annual budget we build with you.</p></div>
+          <div><h3>Spend where it pays</h3><p>Trusted, long-term vendors and contractors, and every project aimed at adding value.</p></div>
+          <div><h3>Stay as close as you like</h3><p>Weigh in on every decision or just read the statement. Either way, you get a fast, personal response.</p></div>
+        </div>
+        <p><a class="text-link" href="/services/#management">See how we manage →</a></p>
+      </div>
+      <div class="opt" data-group="sec" data-opt="c" hidden>
+        <p class="eyebrow dark">The next chapter</p>
+        <h2>Experienced hands. Modern tools.</h2>
+        <p class="story-lede">Blake Bouldin and Ryan English lead the firm today, bringing over 20 years of combined commercial real estate experience and the counsel of founders Bill Bouldin and Glenn English. What that means for your building:</p>
+        <ul class="how-list">
+          <li><strong>Clear numbers.</strong> Custom monthly statements in your AppFolio owner portal, and an annual budget we build with you.</li>
+          <li><strong>Smart spending.</strong> Trusted vendors and contractors, and every project aimed at adding value.</li>
+          <li><strong>Your call.</strong> Be as hands-on or hands-off as you like, with a fast, personal response either way.</li>
         </ul>
         <p><a class="text-link" href="/services/#management">See how we manage →</a></p>
       </div>
@@ -175,6 +198,22 @@
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
     var v = document.querySelector('.hero-video'); if (v) { v.removeAttribute('autoplay'); v.pause(); }
   }
+</script>
+<script>
+/* Copy options switcher: preview only, never shown on production. Remove before merge. */
+(function(){
+  var h=location.hostname, prod=/^(www\.)?boueng\.com$|^gentle-souffle-39d7d2\.netlify\.app$/.test(h);
+  var q=new URLSearchParams(location.search), pick={hero:q.get('hero')||'a',sec:q.get('sec')||'a'};
+  function apply(){document.querySelectorAll('.opt').forEach(function(el){el.hidden=el.dataset.opt!==pick[el.dataset.group];});
+    document.querySelectorAll('.opt-bar button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.opt===pick[b.dataset.group]);});}
+  if(prod){apply();return;}
+  var bar=document.createElement('div');bar.className='opt-bar';
+  bar.innerHTML='<span>Hero</span>'+['a','b','c'].map(function(o){return '<button data-group="hero" data-opt="'+o+'">'+o.toUpperCase()+'</button>'}).join('')+
+    '<span>Section</span>'+['a','b','c'].map(function(o){return '<button data-group="sec" data-opt="'+o+'">'+o.toUpperCase()+'</button>'}).join('');
+  bar.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;pick[b.dataset.group]=b.dataset.opt;apply();
+    history.replaceState(null,'','?hero='+pick.hero+'&sec='+pick.sec);});
+  document.body.appendChild(bar);apply();
+})();
 </script>
 </body>
 </html>

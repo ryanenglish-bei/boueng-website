@@ -327,3 +327,16 @@ a{color:inherit}
 .team .bio{margin:0;color:var(--muted);font-size:15px}
 @media (max-width:900px){.team{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:520px){.team{grid-template-columns:1fr}}
+
+/* Owner promise grid (section option B) */
+.promise-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin:24px 0 26px}
+.promise-grid h3{font-size:19px;margin:0 0 6px;color:var(--ink)}
+.promise-grid h3::before{content:"";display:block;width:40px;height:2px;background:var(--teal);margin-bottom:12px}
+.promise-grid p{margin:0;color:var(--ink-2)}
+@media (max-width:800px){.promise-grid{grid-template-columns:1fr}}
+.story-solo>.opt[data-opt=b]{max-width:1040px}
+/* Preview-only option switcher */
+.opt-bar{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:9999;display:flex;align-items:center;gap:6px;background:#1F2226;color:#fff;padding:8px 12px;border-radius:999px;font:600 13px/1 Inter,sans-serif;box-shadow:0 6px 20px rgba(0,0,0,.3)}
+.opt-bar span{margin:0 4px 0 8px;opacity:.7}
+.opt-bar button{border:1px solid #555;background:transparent;color:#fff;border-radius:999px;width:30px;height:30px;cursor:pointer;font:inherit}
+.opt-bar button[aria-pressed=true]{background:#C2A55A;border-color:#C2A55A;color:#1F2226}
