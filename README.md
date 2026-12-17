@@ -20,5 +20,5 @@ The header and footer are repeated in each page; if you change one, change them 
 ## Preview locally
 `python3 -m http.server` in this folder, then open http://localhost:8000/
 
-## Design option 4 (branch `design-option-4`)
-Cedar Bark top bar with the B&E monogram, Mosswood hero with the Bouldin & English wordmark, light stone page, Golden Fennel buttons. The theme lives in the "Design option 4" block at the end of `assets/css/site.css`; the monogram is `assets/img/monogram.svg` (light) and `monogram-dark.svg` (favicon).
+## Branch: home-refresh
+Draft home page (stats, story, services page, drone hero loop with muted treatment). Preview: home-refresh--gentle-souffle-39d7d2.netlify.app
