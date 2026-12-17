@@ -6,7 +6,7 @@
   if (!el || !window.L) return;
 
   var OFFICE = { name: "Bouldin & English office", ll: [38.56936, -121.30682] }; // 10411 Old Placerville Rd, American Center
-  var DOWNTOWN = { name: "Downtown Sacramento", ll: [38.5766, -121.4934] };
+  var DOWNTOWN = { name: "Sacramento", ll: [38.5985, -121.4800] }; // label just above downtown
   var PROPS = [
     { name: "American Center Office Park", ll: [38.5682, -121.3069], office: true },
     { name: "8360 Belvedere Ave", ll: [38.5380, -121.3976] },
@@ -26,10 +26,10 @@
     { name: "4212 Roseville Rd", ll: [38.6421, -121.4010] },
     { name: "2400 Port St", ll: [38.5731, -121.5419] },
     { name: "6613 Laguna Park Dr", ll: [38.4197, -121.4271] },
-    { name: "22–26 Harter Ave", ll: [38.6852, -121.7609] }
+    { name: "22–26 Harter Ave", ll: [38.6852, -121.7609], edge: true }
   ];
   var TOWNS = [
-    ["Rancho Cordova", 38.6000, -121.3420], ["Folsom", 38.6780, -121.1760], ["Roseville", 38.7600, -121.2880],
+    ["Rancho Cordova", 38.5440, -121.2700], ["Folsom", 38.6780, -121.1760], ["Roseville", 38.7600, -121.2880],
     ["Rocklin", 38.8090, -121.2350], ["Elk Grove", 38.4088, -121.3716], ["West Sacramento", 38.5480, -121.5600],
     ["Woodland", 38.6785, -121.7733], ["North Highlands", 38.6650, -121.3770], ["Gold River", 38.6400, -121.2230]
   ];
@@ -40,8 +40,17 @@
   }).addTo(map);
   map.attributionControl.setPrefix(false);
 
+  // Start centered on our office, framed tight enough to hold every pin except far-out ones
+  // (Woodland), mirrored around the office so it stays in the middle. Pan or zoom out for the rest.
   function fit() {
-    map.fitBounds(L.latLngBounds(PROPS.map(function (p) { return p.ll; }).concat([DOWNTOWN.ll])), { padding: [28, 28] });
+    var dLat = 0, dLng = 0;
+    PROPS.forEach(function (p) {
+      if (p.edge) return;
+      dLat = Math.max(dLat, Math.abs(p.ll[0] - OFFICE.ll[0]));
+      dLng = Math.max(dLng, Math.abs(p.ll[1] - OFFICE.ll[1]));
+    });
+    var b = L.latLngBounds([OFFICE.ll[0] - dLat, OFFICE.ll[1] - dLng], [OFFICE.ll[0] + dLat, OFFICE.ll[1] + dLng]);
+    map.setView(OFFICE.ll, map.getBoundsZoom(b, false, L.point(40, 40)) + (el.clientWidth > 700 ? 0.25 : -0.25));
   }
   fit();
   window.addEventListener("resize", function () { clearTimeout(fit.t); fit.t = setTimeout(fit, 150); });
@@ -57,14 +66,14 @@
     }).addTo(map);
   });
 
-  L.marker(DOWNTOWN.ll, { keyboard: false, title: DOWNTOWN.name,
-    icon: L.divIcon({ className: "map-downtown", html: '<div class="mk"><i></i><span>Downtown<br>Sacramento</span></div>', iconSize: null })
+  L.marker(DOWNTOWN.ll, { interactive: false, keyboard: false,
+    icon: L.divIcon({ className: "map-city", html: "<span>Sacramento</span>", iconSize: null })
   }).addTo(map);
 
   var pins = PROPS.map(function (p) {
     if (p.office) {
       return { p: p, m: L.marker(OFFICE.ll, { title: OFFICE.name + " · " + p.name, zIndexOffset: 1000, keyboard: false,
-        icon: L.divIcon({ className: "map-office", html: '<div class="mk"><img src="/assets/img/monogram-reversed.svg" alt=""><span>Our office</span></div>', iconSize: null })
+        icon: L.divIcon({ className: "map-office", html: '<div class="mk"><img src="/assets/img/monogram-reversed.svg" alt=""></div>', iconSize: null })
       }).addTo(map) };
     }
     return { p: p, m: L.marker(p.ll, { title: p.name, keyboard: false,

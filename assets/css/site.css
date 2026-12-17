@@ -274,24 +274,25 @@ a{color:inherit}
 .cta-choice a{font-size:15px;font-weight:600;border:1px solid var(--ink);background:#fff;color:var(--ink);padding:11px 20px;border-radius:999px;text-decoration:none;transition:background .15s,color .15s}
 .cta-choice a:hover,.cta-choice a:focus-visible{background:var(--teal-deep);border-color:var(--teal-deep);color:#fff}
 
-/* ---- Property map (home, replaces "Where we work" chips) ---- */
+/* ---- Property map (home, replaces "Where we work" chips) ----
+   --pin: managed properties. --pin-avail: properties with space available (accent). */
+.map-section{--pin:var(--gold);--pin-avail:#2F8F8A;--pin-edge:#1E2023}
 .map-section .section-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
-.property-map{height:clamp(380px,52vw,560px);margin-top:24px;border-radius:var(--radius);overflow:hidden;background:#3a3d3a;isolation:isolate}
-.property-map .leaflet-tile-pane{filter:saturate(.55) brightness(.82) contrast(1.05)}
+.property-map{height:clamp(380px,46vw,540px);margin-top:24px;border-radius:var(--radius);overflow:hidden;background:#3a3d3a;isolation:isolate}
+.property-map .leaflet-tile{filter:saturate(.55) brightness(.82) contrast(1.05)}
 .map-legend{display:flex;flex-wrap:wrap;gap:8px 22px;list-style:none;padding:0;margin:14px 0 0;font-size:14px;color:var(--muted)}
 .map-legend li{display:flex;align-items:center;gap:8px}
-.map-legend i{display:inline-block;width:12px;height:12px;border-radius:50%;background:#F4F5F2;border:2px solid var(--ink)}
-.map-legend .lg-avail i{background:var(--gold);border-color:#fff;width:16px;height:16px;box-shadow:0 0 0 3px rgba(194,165,90,.35)}
-.map-legend .lg-office img{width:22px;height:22px;background:var(--ink);border-radius:5px;padding:2px}
-.map-pin i{display:block;width:100%;height:100%;border-radius:50%;background:#F4F5F2;border:2px solid #2A2D31;box-shadow:0 1px 4px rgba(0,0,0,.5);box-sizing:border-box}
+.map-legend i{display:inline-block;width:12px;height:12px;border-radius:50%;background:var(--pin);border:2px solid var(--pin-edge)}
+.map-legend .lg-avail i{background:var(--pin-avail);border-color:#fff;width:15px;height:15px;box-shadow:0 0 0 3px color-mix(in srgb,var(--pin-avail) 40%,transparent)}
+.map-legend .lg-office span.badge{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--ink);border:2px solid var(--gold)}
+.map-legend .lg-office img{width:16px;height:16px;object-fit:contain}
+.map-pin i{display:block;width:100%;height:100%;border-radius:50%;background:var(--pin);border:2px solid var(--pin-edge);box-shadow:0 1px 4px rgba(0,0,0,.5);box-sizing:border-box}
 .map-pin.is-available a{display:block;width:100%;height:100%;border-radius:50%}
-.map-pin.is-available i{background:var(--gold);border:2px solid #fff;box-shadow:0 0 0 4px rgba(194,165,90,.45),0 2px 6px rgba(0,0,0,.5);transition:transform .15s}
+.map-pin.is-available i{background:var(--pin-avail);border:2px solid #fff;box-shadow:0 0 0 4px color-mix(in srgb,var(--pin-avail) 45%,transparent),0 2px 6px rgba(0,0,0,.5);transition:transform .15s}
 .map-pin.is-available a:hover i,.map-pin.is-available a:focus-visible i{transform:scale(1.25)}
-.map-office .mk{display:flex;align-items:center;gap:6px;transform:translate(-19px,-19px)}
-.map-office img{width:34px;height:34px;background:var(--ink);border:2px solid var(--gold);border-radius:8px;padding:3px;box-shadow:0 2px 8px rgba(0,0,0,.55)}
-.map-office span,.map-downtown span{font:600 12px/1.15 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.9);white-space:nowrap}
-.map-downtown .mk{display:flex;align-items:center;gap:7px;transform:translate(-11px,-11px)}
-.map-downtown i{display:block;width:18px;height:18px;border-radius:3px;background:var(--teal);border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.6);transform:rotate(45deg)}
+.map-office .mk{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:#1E2023;border:2px solid var(--gold);box-shadow:0 2px 8px rgba(0,0,0,.6);transform:translate(-20px,-20px)}
+.map-office img{width:24px;height:24px;object-fit:contain;margin-left:1px}
+.map-city span{display:block;transform:translate(-50%,-50%);font:700 19px/1 "Playfair Display",Georgia,serif;letter-spacing:.16em;text-transform:uppercase;color:#fff;text-shadow:0 1px 4px rgba(0,0,0,.95),0 0 12px rgba(0,0,0,.6);white-space:nowrap}
 .map-town span{display:block;transform:translate(-50%,-50%);font:500 12px var(--sans);letter-spacing:.04em;color:rgba(255,255,255,.82);text-shadow:0 1px 3px rgba(0,0,0,.95);white-space:nowrap}
 .property-map .leaflet-control-attribution{font-size:10px;background:rgba(255,255,255,.7)}
 .card.is-target{box-shadow:0 0 0 3px var(--gold)}
@@ -299,9 +300,7 @@ a{color:inherit}
 @media (max-width:640px){
   .property-map{height:420px}
   .map-town{display:none}
-  .map-office span{display:none}
-  .map-office img{width:26px;height:26px;padding:2px}
-  .map-office .mk{transform:translate(-15px,-15px)}
-  .map-downtown span{font-size:10px;text-align:right}
-  .map-downtown .mk{flex-direction:row-reverse;transform:translate(calc(-100% + 11px),-11px)}
+  .map-city span{font-size:15px}
+  .map-office .mk{width:28px;height:28px;transform:translate(-16px,-16px)}
+  .map-office img{width:18px;height:18px}
 }
