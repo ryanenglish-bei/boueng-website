@@ -13,9 +13,12 @@
 <meta property="og:url" content="https://www.boueng.com/">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Caladea:wght@400;700&family=Inter:wght@400;500;600&family=Playfair+Display:wght@400;700&family=Outfit:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/vendor/leaflet/leaflet.css">
 <link rel="stylesheet" href="/assets/css/site.css">
 <script src="/assets/js/site.js" defer></script>
 <script src="/assets/js/featured.js" defer></script>
+<script src="/assets/vendor/leaflet/leaflet.js" defer></script>
+<script src="/assets/js/map.js" defer></script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"RealEstateAgent","name":"Bouldin & English, Inc.","foundingDate":"1984","telephone":"+1-916-361-8000","url":"https://www.boueng.com/",
  "address":{"@type":"PostalAddress","streetAddress":"10411 Old Placerville Road, Suite 215","addressLocality":"Sacramento","addressRegion":"CA","postalCode":"95827","addressCountry":"US"},
@@ -56,8 +59,8 @@
   <section class="stats stats-4" aria-label="At a glance">
     <div class="wrap">
       <div><strong>1984</strong><span>Founded in Sacramento</span></div>
-      <div><strong>30</strong><span>Buildings we manage</span></div>
-      <div><strong>1.19M</strong><span>Square feet under management</span></div>
+      <div><strong>30</strong><span>Properties we manage</span></div>
+      <div><strong>1M+</strong><span>Square feet under management</span></div>
       <div><strong>130+</strong><span>Businesses in our buildings</span></div>
     </div>
   </section>
@@ -106,12 +109,17 @@
     </div>
   </section>
 
-  <section class="section soft">
+  <section class="section soft map-section">
     <div class="wrap">
-      <p class="eyebrow dark">Where we work</p>
-      <h2>Across the Sacramento region</h2>
-      <ul class="places">
-        <li>Sacramento</li><li>Rancho Cordova</li><li>Gold River</li><li>Roseville</li><li>Rocklin</li><li>Folsom</li><li>Elk Grove</li><li>North Highlands</li><li>West Sacramento</li><li>Fair Oaks</li><li>Woodland</li>
+      <div class="section-head">
+        <p class="eyebrow dark">Where we work</p>
+        <a class="text-link" href="/listings/">See available space →</a>
+      </div>
+      <div class="property-map" id="property-map" role="img" aria-label="Satellite map of the Sacramento region showing the properties Bouldin &amp; English manages, from Woodland to Folsom and Rocklin to Elk Grove, with our office near Rancho Cordova and downtown Sacramento labeled."></div>
+      <ul class="map-legend">
+        <li class="lg-office"><img src="/assets/img/monogram.svg" alt="">Our office, American Center Office Park</li>
+        <li><i></i>Property we manage</li>
+        <li class="lg-avail"><i></i>Space available (click for the listing)</li>
       </ul>
     </div>
   </section>

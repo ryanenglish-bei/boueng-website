@@ -1,5 +1,6 @@
 [
   {
+    "id": "fite-circle",
     "title": "Fite Circle Showroom Warehouse",
     "address": "3129 Fite Circle, Suite 140",
     "city": "Sacramento, CA 95827",
@@ -14,6 +15,7 @@
     "photo": "photos/3129-fite-circle.jpg"
   },
   {
+    "id": "pyrites-way",
     "title": "11200 Pyrites Way",
     "address": "11200 Pyrites Way, Suites 100 & 200",
     "city": "Gold River, CA 95670",
@@ -28,6 +30,7 @@
     "photo": "photos/11200-pyrites-way.jpg"
   },
   {
+    "id": "fitzgerald-rd",
     "title": "Fitzgerald Road Industrial",
     "address": "3339 Fitzgerald Rd, Suite 10 · 3319 Fitzgerald Rd, Suite 2",
     "city": "Rancho Cordova, CA 95742",
@@ -42,6 +45,7 @@
     "photo": "photos/fitzgerald-rd.jpg"
   },
   {
+    "id": "orange-grove",
     "title": "North Watt Industrial",
     "address": "3485 Orange Grove Ave, Suite E",
     "city": "North Highlands, CA 95660",
@@ -56,6 +60,7 @@
     "photo": "photos/3485-orange-grove-ave.jpg"
   },
   {
+    "id": "sunrise-blvd",
     "title": "2200 Sunrise Boulevard",
     "address": "2200 Sunrise Blvd, Suites 168 & 220",
     "city": "Gold River, CA 95670",
@@ -70,6 +75,7 @@
     "photo": "photos/2200-sunrise-blvd.jpg"
   },
   {
+    "id": "santa-clara-dr",
     "title": "1624 Santa Clara Drive",
     "address": "1624 Santa Clara Drive, Suites 110, 200, 232 & 250",
     "city": "Roseville, CA 95661",
@@ -84,6 +90,7 @@
     "photo": "photos/1624-santa-clara-dr.jpg"
   },
   {
+    "id": "douglas-blvd",
     "title": "Douglas Blvd Dental Suite",
     "address": "2520 Douglas Blvd, Suite 120",
     "city": "Roseville, CA 95661",

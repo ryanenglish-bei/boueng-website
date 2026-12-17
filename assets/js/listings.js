@@ -1,5 +1,6 @@
 // Renders listing cards from /listings/listings.json.
 // To add a listing: put the PDF in listings/pdfs/, a photo in listings/photos/, and add an entry to listings.json.
+// Give each entry a short "id": the home-page map turns a property's pin gold when its id is listed (see assets/js/map.js).
 (function () {
   var CONTACTS = {
     "Blake Bouldin": "blake.bouldin@boueng.com",
@@ -39,7 +40,7 @@
       ? '<a class="card-photo" href="' + esc(b.pdf) + '" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">' +
           '<img src="' + esc(b.photo) + '" alt="" loading="lazy" width="600" height="400"></a>'
       : "";
-    return '<li class="card" data-type="' + esc(b.type) + '">' + photo +
+    return '<li class="card"' + (b.id ? ' id="' + esc(b.id) + '"' : "") + ' data-type="' + esc(b.type) + '">' + photo +
       '<div class="card-top"><span class="tag">' + esc(b.type) + '</span><span class="deal">' + esc(b.deal) + "</span></div>" +
       '<div class="card-body">' +
         "<div><h2>" + esc(b.title) + '</h2><p class="addr">' + esc(b.address) + "<br>" + esc(b.city) + "</p></div>" +
@@ -69,7 +70,12 @@
 
   fetch("/listings/listings.json")
     .then(function (r) { return r.json(); })
-    .then(function (data) { items = data; render("all"); })
+    .then(function (data) {
+      items = data; render("all");
+      // Arriving from a map pin (/listings/#id): scroll to that card and mark it.
+      var hit = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+      if (hit) { hit.classList.add("is-target"); hit.scrollIntoView({ block: "start" }); }
+    })
     .catch(function () {
       list.innerHTML = '<li class="empty">Brochures could not load. Call (916) 361-8000 and we\'ll send them over.</li>';
     });
