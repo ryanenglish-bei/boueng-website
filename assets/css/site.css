@@ -312,3 +312,4 @@ a{color:inherit}
 .feat-meta .tag{color:#E9A585}
 .section-head h2::after,.map-section h2::after{content:none}
 .stats .stat strong,.stats strong{color:inherit}
+.map-section .section-head{align-items:baseline;margin-bottom:16px}.map-section .section-head .eyebrow{margin:0}.map-section .property-map{margin-top:0}
