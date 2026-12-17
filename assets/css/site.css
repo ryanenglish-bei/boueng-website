@@ -273,3 +273,26 @@ a{color:inherit}
 .cta-choice{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
 .cta-choice a{font-size:15px;font-weight:600;border:1px solid var(--ink);background:#fff;color:var(--ink);padding:11px 20px;border-radius:999px;text-decoration:none;transition:background .15s,color .15s}
 .cta-choice a:hover,.cta-choice a:focus-visible{background:var(--teal-deep);border-color:var(--teal-deep);color:#fff}
+
+/* ---- Property map (home, replaces "Where we work" chips) ---- */
+.map-section .section-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+.property-map{height:clamp(380px,52vw,560px);margin-top:24px;border-radius:var(--radius);overflow:hidden;background:#3a3d3a;isolation:isolate}
+.property-map .leaflet-tile-pane{filter:saturate(.55) brightness(.82) contrast(1.05)}
+.map-legend{display:flex;flex-wrap:wrap;gap:8px 22px;list-style:none;padding:0;margin:14px 0 0;font-size:14px;color:var(--muted)}
+.map-legend li{display:flex;align-items:center;gap:8px}
+.map-legend i{display:inline-block;width:12px;height:12px;border-radius:50%;background:#F4F5F2;border:2px solid var(--ink)}
+.map-legend .lg-avail i{background:var(--gold);border-color:#fff;width:16px;height:16px;box-shadow:0 0 0 3px rgba(194,165,90,.35)}
+.map-legend .lg-office img{width:22px;height:22px;background:var(--ink);border-radius:5px;padding:2px}
+.map-pin i{display:block;width:100%;height:100%;border-radius:50%;background:#F4F5F2;border:2px solid #2A2D31;box-shadow:0 1px 4px rgba(0,0,0,.5);box-sizing:border-box}
+.map-pin.is-available a{display:block;width:100%;height:100%;border-radius:50%}
+.map-pin.is-available i{background:var(--gold);border:2px solid #fff;box-shadow:0 0 0 4px rgba(194,165,90,.45),0 2px 6px rgba(0,0,0,.5);transition:transform .15s}
+.map-pin.is-available a:hover i,.map-pin.is-available a:focus-visible i{transform:scale(1.25)}
+.map-office{display:flex;align-items:center;gap:6px;transform:translate(-17px,-17px)}
+.map-office img{width:34px;height:34px;background:var(--ink);border:2px solid var(--gold);border-radius:8px;padding:3px;box-shadow:0 2px 8px rgba(0,0,0,.55)}
+.map-office span,.map-downtown span{font:600 12px/1.15 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.9);white-space:nowrap}
+.map-downtown{display:flex;align-items:center;gap:7px;transform:translate(-9px,-9px)}
+.map-downtown i{display:block;width:18px;height:18px;border-radius:3px;background:var(--teal);border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.6);transform:rotate(45deg)}
+.map-town span{display:block;transform:translate(-50%,-50%);font:500 12px var(--sans);letter-spacing:.04em;color:rgba(255,255,255,.82);text-shadow:0 1px 3px rgba(0,0,0,.95);white-space:nowrap}
+.property-map .leaflet-control-attribution{font-size:10px;background:rgba(255,255,255,.7)}
+.card.is-target{box-shadow:0 0 0 3px var(--gold)}
+.card{scroll-margin-top:96px}
