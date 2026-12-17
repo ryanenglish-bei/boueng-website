@@ -40,17 +40,11 @@
   }).addTo(map);
   map.attributionControl.setPrefix(false);
 
-  // Start centered on our office, framed tight enough to hold every pin except far-out ones
-  // (Woodland), mirrored around the office so it stays in the middle. Pan or zoom out for the rest.
+  // Start framed on the pin cluster (Rocklin to Elk Grove, West Sacramento to Folsom), which
+  // leaves our office just off-center. Far-out pins (edge: true, e.g. Woodland) may sit at the edge.
   function fit() {
-    var dLat = 0, dLng = 0;
-    PROPS.forEach(function (p) {
-      if (p.edge) return;
-      dLat = Math.max(dLat, Math.abs(p.ll[0] - OFFICE.ll[0]));
-      dLng = Math.max(dLng, Math.abs(p.ll[1] - OFFICE.ll[1]));
-    });
-    var b = L.latLngBounds([OFFICE.ll[0] - dLat, OFFICE.ll[1] - dLng], [OFFICE.ll[0] + dLat, OFFICE.ll[1] + dLng]);
-    map.setView(OFFICE.ll, map.getBoundsZoom(b, false, L.point(40, 40)) + (el.clientWidth > 700 ? 0.25 : -0.25));
+    var core = PROPS.filter(function (p) { return !p.edge; }).map(function (p) { return p.ll; });
+    map.fitBounds(L.latLngBounds(core), { paddingTopLeft: [50, 60], paddingBottomRight: [50, 50] });
   }
   fit();
   window.addEventListener("resize", function () { clearTimeout(fit.t); fit.t = setTimeout(fit, 150); });
