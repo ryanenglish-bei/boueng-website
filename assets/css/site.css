@@ -313,3 +313,17 @@ a{color:inherit}
 .section-head h2::after,.map-section h2::after{content:none}
 .stats .stat strong,.stats strong{color:inherit}
 .map-section .section-head{align-items:baseline;margin-bottom:16px}.map-section .section-head .eyebrow{margin:0}.map-section .property-map{margin-top:0}
+
+/* 3-up stats */
+.stats-3 .wrap{grid-template-columns:repeat(3,1fr)}
+.stats-3 .wrap>div{padding:30px 18px}
+.stats-3 strong{font-size:36px}
+@media (max-width:640px){.stats-3 .wrap{grid-template-columns:repeat(3,1fr)}.stats-3 .wrap>div:nth-child(3){border-left:1px solid var(--line);padding-left:12px}.stats-3 .wrap>div{padding:22px 10px}.stats-3 strong{font-size:26px}.stats-3 span{font-size:13px}}
+/* About: team */
+.team{display:grid;grid-template-columns:repeat(3,1fr);gap:36px 28px;margin-top:32px}
+.team .photo-slot .ph{aspect-ratio:4/5}
+.team h3{font-size:19px;margin:14px 0 2px;color:var(--ink)}
+.team .role{margin:0 0 8px;color:var(--teal-deep);font-size:14px;font-weight:600;letter-spacing:.04em;text-transform:uppercase}
+.team .bio{margin:0;color:var(--muted);font-size:15px}
+@media (max-width:900px){.team{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:520px){.team{grid-template-columns:1fr}}
